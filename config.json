@@ -1,7 +1,7 @@
 {
   "detector": "venue_date",
   "movie": "Avengers: Doomsday (MS Infinity Vision 3D)",
-  "requested_date": "20261217",
+  "requested_date": "20261222",
   "venue_code": "ILKS",
   "venue_label": "PVR Lakeshore, Y Junction",
   "url_template": "https://in.bookmyshow.com/movies/hyderabad/avengers-doomsday/buytickets/ET00526306/{date}"
